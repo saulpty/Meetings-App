@@ -1,0 +1,7 @@
+Applied migrations:
+1746551400_create_panama_sync_tables at 2026-05-06T18:35:27.670Z
+1746900000_add_priority_to_agenda_items at 2026-05-07T14:40:02.866Z
+1746903000_add_brief_to_meetings at 2026-05-07T14:52:34.986Z
+1746904800_add_meeting_notes at 2026-05-07T15:35:30.359Z
+1746905000_fix_upcoming_meeting_date at 2026-05-07T20:16:28.848Z
+1746906000_add_app_settings at 2026-05-07T20:30:38.370Z
